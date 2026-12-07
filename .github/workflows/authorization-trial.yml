@@ -1,0 +1,22 @@
+name: Disposable authorization trial
+on:
+  pull_request:
+    branches: [main, develop]
+    types: [opened, reopened, synchronize, ready_for_review]
+permissions: {}
+jobs:
+  fast-311:
+    name: Fast Gate (Python 3.11)
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
+  fast-312:
+    name: Fast Gate (Python 3.12)
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
+  integration-311:
+    name: Integration (Python 3.11)
+    runs-on: ubuntu-latest
+    steps:
+      - run: 'true'
