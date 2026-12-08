@@ -9,7 +9,7 @@ jobs:
     name: Fast Gate (Python 3.11)
     runs-on: ubuntu-latest
     steps:
-      - run: 'true'
+      - run: 'false'
   fast-312:
     name: Fast Gate (Python 3.12)
     runs-on: ubuntu-latest
